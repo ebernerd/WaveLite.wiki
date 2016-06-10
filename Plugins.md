@@ -1,6 +1,6 @@
 Plugins are how you customise WaveLite. You can register new styles, and create your own key bindings and custom behaviour with them. They're pretty simple: just Lua files (if you don't know Lua too well, [take a look here](https://www.lua.org/pil/contents.html)).
 
-Take a look at [[Plugin Documentation]] for detailed information about the various APIs you'll be able to use.
+Take a look at the [[Plugin Documentation]] for detailed information about the various APIs you'll be able to use.
 
 ### Getting started
 
