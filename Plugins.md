@@ -1,6 +1,6 @@
 Plugins are how you customise WaveLite. You can register new styles, and create your own key bindings and custom behaviour with them. They're pretty simple: just Lua files (if you don't know Lua too well, [take a look here](https://www.lua.org/pil/contents.html)).
 
-There's some detailed documentation on the plugin's environment and all the APIs you'll have access to [here](ebernerd/WaveLite/wiki/docs/Plugins).
+There's some detailed documentation on the plugin's environment and all the APIs you'll have access to [here](/ebernerd/WaveLite/wiki/docs/Plugins).
 
 ### Getting started
 
